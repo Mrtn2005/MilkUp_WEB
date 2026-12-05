@@ -1,7 +1,12 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×Ó¢Ö¥¢ëiºÙbë5# MilkUp Â· Web del producto
+# MilkUp Â· Web del producto
 
 PÃ¡gina estÃ¡tica de MilkUp, adaptada a mÃ³vil y ordenador a partir de la presentaciÃ³n final.
 
 ## Archivos
 
-- `index.htã{h‘éì¶»§q«^tìÛ‹‚‹H\ÜÙ]ËÛZ[İ\[ÙÛËÙXœˆÙÛİ\ÈHH0î›[XH™\Ù[XÚpìÛ‹‚‚“HÙXˆYYHX›XØ\œÙH\ÙHH˜pë^ˆHH˜[XHXZ[˜ÛÛˆÚ]XˆYÙ\Ë‚
+- `index.html`: pÃ¡gina del producto, sabores e Instagram.
+- `assets/milkup-pack.webp`: envase plateado extraÃ­do de la Ãºltima presentaciÃ³n.
+- `assets/milkup-logo.webp`: logotipo de la Ãºltima presentaciÃ³n.
+
+La web puede publicarse desde la raÃ­z de la rama `main` con GitHub Pages.
+
